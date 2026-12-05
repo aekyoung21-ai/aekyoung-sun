@@ -167,7 +167,8 @@ export default function Home() {
   return (
     <div className="space-y-14 max-lg:space-y-10">
       {/* ── 매거진 마스트헤드 ── */}
-      <section className="pb-2">
+      <section className="flex flex-col-reverse gap-8 pb-2 sm:flex-row sm:items-end sm:justify-between">
+        <div className="min-w-0">
         <div className="accent text-[12px] font-bold uppercase tracking-[0.3em]">
           Researcher · AI in Education
         </div>
@@ -186,6 +187,15 @@ export default function Home() {
         <p className="mt-5 text-[13.5px] font-bold uppercase tracking-[0.14em]">
           {profile.keywords.join("  /  ")}
         </p>
+        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`${process.env.GH_PAGES === "1" ? "/aekyoung-sun" : ""}/profile.jpg`}
+          alt="선애경 프로필 사진"
+          width={800}
+          height={1000}
+          className="w-[180px] shrink-0 rounded-xl object-cover sm:w-[220px] lg:w-[260px]"
+        />
       </section>
 
       {/* ── 01 About — 모바일·데스크톱 공통 노출 ── */}
