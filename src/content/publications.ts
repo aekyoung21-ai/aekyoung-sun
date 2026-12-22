@@ -1,5 +1,6 @@
 // 논문·저서 — 이력서 PDF(2026-07-08)와 1:1 대조 완료 (14편 + 저서 1권)
-// ⚠️ 절대규칙: 게재 완료된 논문만. 심사중·투고중·작성중 절대 추가 금지.
+// ⚠️ 절대규칙: 게재 완료(또는 게재 확정·교수님 지시로 「게재 예정」 표시)만. 심사중·투고중·작성중 절대 추가 금지.
+// 게재 예정 논문은 upcoming: true → 「게재 예정」 배지. 발간되면 권호·쪽수 채우고 upcoming 삭제.
 // 논문 추가 시: 아래 배열 맨 앞에 객체 추가 → npm run build → 재배포
 
 export type Role = "단독저자" | "제1저자" | "교신저자" | "공동저자";
@@ -12,9 +13,30 @@ export interface Publication {
   volume: string;
   pages: string;
   role: Role;
+  upcoming?: boolean;
 }
 
 export const publications: Publication[] = [
+  {
+    authors: "선애경",
+    year: 2027,
+    title: "생성형 AI 활용 실습의 설계 원리와 운영 사례: 사범대학 전공과목과 교직과목을 중심으로",
+    journal: "교원교육",
+    volume: "",
+    pages: "",
+    role: "단독저자",
+    upcoming: true,
+  },
+  {
+    authors: "선애경",
+    year: 2026,
+    title: "사립대학 적립금 규제정책의 다차원 분석: 규범·구조·구성·기술 차원의 정합성을 중심으로",
+    journal: "교육재정경제연구",
+    volume: "35(4)",
+    pages: "",
+    role: "단독저자",
+    upcoming: true,
+  },
   {
     authors: "선애경",
     year: 2026,
@@ -252,4 +274,4 @@ export const reports: Report[] = [
 ];
 
 // 홈 Highlights에 노출할 대표논문 3편 (단독/제1저자 위주)
-export const highlights = [publications[0], publications[2], publications[3]];
+export const highlights = [publications[2], publications[4], publications[5]];

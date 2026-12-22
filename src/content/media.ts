@@ -10,6 +10,13 @@ export interface MediaItem {
 
 export const media: MediaItem[] = [
   {
+    date: "2026.11.26",
+    outlet: "교수신문",
+    title: "고려대 공학교육혁신센터, 2026 Energy ICDF 개최…3개국 15개 팀 참가",
+    url: "https://www.kyosu.net/news/articleView.html?idxno=212880",
+    note: "국제창의종합설계 경진대회(ICDF) 기획·운영",
+  },
+  {
     date: "2026.11.02",
     outlet: "한국강사신문",
     title: "자유기업원, 선애경 고려대 공학교육혁신센터 연구교수의 대학 적립금 운용·제도 개선 리포트 발간",

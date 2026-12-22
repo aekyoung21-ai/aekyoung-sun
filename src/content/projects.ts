@@ -5,9 +5,17 @@ export interface ResearchProject {
   role: string;
   period: string;
   org: string;
+  upcoming?: boolean;
 }
 
 export const researchProjects: ResearchProject[] = [
+  {
+    title: "학생 주도형 생성형 AI 텀프로젝트 모듈 개발 및 표준화 연구: 공학재료학 4주 RAG 기반 모듈을 중심으로 (미래고등교육혁신방안 특별연구)",
+    role: "공동연구원",
+    period: "2027.01 ~ 2027.06",
+    org: "고려대학교 교육혁신팀",
+    upcoming: true,
+  },
   {
     title: "AI 시대 미래형 현장 연계 교육과정 설계를 위한 실태 및 잠재 프로파일 분석 연구",
     role: "공동연구원",

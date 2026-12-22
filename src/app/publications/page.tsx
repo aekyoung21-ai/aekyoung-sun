@@ -29,13 +29,19 @@ export default function Publications() {
               </span>
               <p className="text-[15px] leading-7">
                 {p.authors}. ({p.year}). <b>{p.title}</b>.{" "}
-                <em className="font-medium">{p.journal}</em>, {p.volume},{" "}
-                {p.pages}.
+                <em className="font-medium">{p.journal}</em>
+                {p.volume ? `, ${p.volume}` : ""}
+                {p.pages ? `, ${p.pages}` : ""}.
               </p>
-              <span className="justify-self-start sm:justify-self-end">
+              <span className="flex flex-wrap items-center gap-1.5 justify-self-start sm:flex-col sm:items-end sm:justify-self-end">
                 <span className="accent accent-bg rounded-full px-2.5 py-0.5 text-[11.5px] font-bold">
                   {p.role}
                 </span>
+                {p.upcoming && (
+                  <span className="accent-fill rounded-full px-2.5 py-0.5 text-[11px] font-bold">
+                    게재 예정
+                  </span>
+                )}
               </span>
             </li>
           ))}
@@ -131,6 +137,11 @@ export default function Publications() {
               <p className="text-[14.5px] font-semibold leading-6">
                 {pr.title}
                 <span className="muted ml-2 font-normal">— {pr.role}</span>
+                {pr.upcoming && (
+                  <span className="accent-fill ml-2 rounded-full px-2.5 py-0.5 align-middle text-[11px] font-bold">
+                    예정
+                  </span>
+                )}
               </p>
               <span className="muted text-[13.5px] sm:justify-self-end">
                 {pr.org}
