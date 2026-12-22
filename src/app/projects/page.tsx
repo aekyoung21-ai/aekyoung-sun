@@ -38,7 +38,7 @@ export default function Projects() {
                 {p.summary}
               </p>
               <p className="muted mt-3 text-[13px] uppercase tracking-wider">
-                {p.role} · {p.since} ~
+                {p.role}{p.since ? ` · ${p.since} ~` : ""}
               </p>
             </div>
           </li>

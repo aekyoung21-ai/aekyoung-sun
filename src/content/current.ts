@@ -6,7 +6,7 @@ export interface CurrentProject {
   title: string;
   summary: string;
   role: string;
-  since: string;
+  since?: string;
   status: string;
 }
 
@@ -18,14 +18,6 @@ export const currentProjects: CurrentProject[] = [
     role: "공동연구",
     since: "2026.04",
     status: "진행 중 · 학술지 투고 준비",
-  },
-  {
-    title: "AI 공학교육지원센터 설립·운영",
-    summary:
-      "고려대학교 공과대학 전공교육 혁신 TF에서 AI 공학교육지원센터 설립 기획을 주도. 교수 코호트, AI 교수법·도구 개발, AI 조교 인프라 등 6대 기능 모듈을 설계했으며, 2026학년도 2학기 교수 코호트 파일럿을 시작한다.",
-    role: "설립 기획 주도 · 운영교수",
-    since: "2026.04",
-    status: "진행 중 · Phase 1 파일럿 준비",
   },
   {
     title: "공학교육혁신센터(KUICEE) AI 교육 프로그램",
@@ -42,5 +34,12 @@ export const currentProjects: CurrentProject[] = [
     role: "개인 연구·개발",
     since: "2025",
     status: "진행 중 · 상시 운영",
+  },
+  {
+    title: "AI 공학교육지원센터 설립·운영 기획",
+    summary:
+      "고려대학교 공과대학 전공교육 혁신 TF에서 AI 공학교육지원센터 설립을 기획. 교수 코호트, AI 교수법·도구 개발, AI 조교 인프라 등 6대 기능 모듈을 설계했다.",
+    role: "설립·운영 기획",
+    status: "예정",
   },
 ];
