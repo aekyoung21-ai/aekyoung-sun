@@ -20,7 +20,6 @@ export const talks: Talk[] = [
     title: "생성형 AI 활용 수업설계 워크숍",
     host: "건국대학교 교수학습지원센터",
     format: "워크숍",
-    upcoming: true,
   },
   {
     date: "2026.11.23",
@@ -39,7 +38,6 @@ export const talks: Talk[] = [
     title: "Research OS 워크숍 멘토 (2026.11~12)",
     host: "고려대학교 학부대학",
     format: "워크숍",
-    ongoing: true,
   },
   {
     date: "2026.10.28",
@@ -52,6 +50,7 @@ export const talks: Talk[] = [
     title: "「AI 상상력 라이브러리」 교수자용 AI 활용 콘텐츠 개발 (2026.09~2027.02)",
     host: "서울여자대학교 교수학습센터",
     format: "자문",
+    ongoing: true,
   },
   {
     date: "2026.08.27",
