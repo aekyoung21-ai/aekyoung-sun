@@ -129,19 +129,21 @@ export default function Publications() {
           {researchProjects.map((pr) => (
             <li
               key={pr.title}
-              className="grid grid-cols-1 items-baseline gap-x-8 gap-y-1 border-b hairline py-4 sm:grid-cols-[170px_minmax(0,1fr)_220px]"
+              className="grid grid-cols-1 items-baseline gap-x-6 gap-y-1 border-b hairline py-4 sm:grid-cols-[130px_minmax(0,1fr)_auto]"
             >
               <span className="muted text-[13.5px] tabular-nums">
                 {pr.period}
               </span>
               <p className="text-[14.5px] font-semibold leading-6">
                 {pr.title}
-                <span className="muted ml-2 font-normal">— {pr.role}</span>
-                {pr.upcoming && (
-                  <span className="accent-fill ml-2 rounded-full px-2.5 py-0.5 align-middle text-[11px] font-bold">
-                    예정
-                  </span>
-                )}
+                <span className="whitespace-nowrap">
+                  <span className="muted ml-2 font-normal">— {pr.role}</span>
+                  {pr.upcoming && (
+                    <span className="accent-fill ml-2 rounded-full px-2.5 py-0.5 align-middle text-[11px] font-bold">
+                      예정
+                    </span>
+                  )}
+                </span>
               </p>
               <span className="muted text-[13.5px] sm:justify-self-end">
                 {pr.org}
