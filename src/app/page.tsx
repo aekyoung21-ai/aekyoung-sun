@@ -36,14 +36,13 @@ function CareerBlock() {
   return (
     <>
       {/* 핵심 직책 — 상단 강조 */}
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-4">
         {profile.career
           .filter((c) => c.primary)
           .map((c) => (
             <div
               key={c.period + c.org}
-              className="accent-bg rounded-xl border-l-4 p-5"
-              style={{ borderColor: "var(--accent)" }}
+              className="accent-bg rounded-xl p-5"
             >
               <div className="serif accent text-[22px] font-bold leading-tight">
                 {c.role}
