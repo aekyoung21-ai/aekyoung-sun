@@ -22,7 +22,7 @@ export const publications: Publication[] = [
     year: 2027,
     title: "생성형 AI 활용 실습의 설계 원리와 운영 사례: 사범대학 전공과목과 교직과목을 중심으로",
     journal: "교원교육",
-    volume: "",
+    volume: "43(1)",
     pages: "",
     role: "단독저자",
     upcoming: true,
@@ -237,14 +237,6 @@ export const presentations: Presentation[] = [
     date: "2025.06.28",
     title: "생성형AI와 텍스트마이닝 결합을 통한 교육 거버넌스 연구동향 분석 및 미래예측",
     venue: "한국교육학회 2025 연차학술대회 (한국교육행정학회 분과세션)",
-    role: "단독저자",
-  },
-  {
-    authors: "선애경",
-    year: 2025,
-    date: "2025.06.18",
-    title: "미국 ‘교육부 폐지’ 구상 분석을 통한 한국 교육거버넌스 재구조화 방향",
-    venue: "한국행정학회 하계국제공동학술대회 (자유기업원 세션)",
     role: "단독저자",
   },
 ];
