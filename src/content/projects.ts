@@ -10,7 +10,7 @@ export interface ResearchProject {
 
 export const researchProjects: ResearchProject[] = [
   {
-    title: "학생 주도형 생성형 AI 텀프로젝트 모듈 개발 및 표준화 연구: 공학재료학 4주 RAG 기반 모듈을 중심으로 (미래고등교육혁신방안 특별연구)",
+    title: "학생 주도형 생성형 AI 텀프로젝트 모듈 개발 및 표준화 연구: 공학재료학 4주 RAG 기반 모듈을 중심으로",
     role: "공동연구원",
     period: "2027.01 ~ 2027.06",
     org: "고려대학교 교육혁신팀",
