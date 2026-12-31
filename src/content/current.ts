@@ -17,7 +17,7 @@ export const currentProjects: CurrentProject[] = [
       "고려대학교 컴퓨터학과(유혁 교수 연구팀)·Classduo와 협력하여, 대형 교양강의에서 AI 조교 사용 로그를 기반으로 학습자의 행동 패턴을 잠재프로파일분석(LPA)으로 유형화하는 연구. 자기보고식 측정의 한계를 행동 데이터로 보완하고, 프로파일별 학습 성과 차이를 검증한다.",
     role: "공동연구",
     since: "2026.04",
-    status: "진행 중 · 학술지 투고 준비",
+    status: "진행 중 · SSCI 투고 준비",
   },
   {
     title: "공학교육혁신센터(KUICEE) AI 교육 프로그램",
