@@ -28,10 +28,10 @@ export const profile = {
     "현재 대학 수업과 연구에서의 AI 활용, 생성형 AI 윤리 가이드라인, 공학교육 혁신을 연구하고 실천한다.",
     "고려대학교 공학교육혁신센터 연구교수로 재직하며, 2026년 9월부터 본부 대학혁신지원사업에 공동 소속되어, 고려대학교 전체의 AI 교수법 개발에 주도적으로 참여한다.",
     "AI 에이전트 시스템을 직접 개발·활용하며, 대학과 기관 대상 AI 활용·윤리 특강과 자문을 활발히 수행한다.",
-    "한국교원교육학회 사무총장(2026~)을 맡고 있으며, 한국교육학회 사무국장(2022~2024)을 지냈다.",
+    "한국교원교육학회 사무총장(2026)과 한국교육학회 사무국장(2022~2024)을 지냈다.",
   ],
   aboutEn:
-    "Aekyoung Sun is a Research Professor at the Innovation Center for Engineering Education, Korea University. She received her Ph.D. in Education (Educational Administration and Higher Education) from Korea University in 2024, with a dissertation combining generative AI and text mining for research on educational governance. Her current work focuses on the use of AI in university teaching and research, ethical frameworks for generative AI, and innovation in engineering education. Since September 2026, she has also been jointly affiliated with the University Innovation Support Project at Korea University, taking a leading role in developing AI-integrated pedagogy across the university. She serves as Secretary General of the Korean Society for the Study of Teacher Education (2026–) and previously served as Secretary General of the Korean Educational Research Association (2022–2024).",
+    "Aekyoung Sun is a Research Professor at the Innovation Center for Engineering Education, Korea University. She received her Ph.D. in Education (Educational Administration and Higher Education) from Korea University in 2024, with a dissertation combining generative AI and text mining for research on educational governance. Her current work focuses on the use of AI in university teaching and research, ethical frameworks for generative AI, and innovation in engineering education. Since September 2026, she has also been jointly affiliated with the University Innovation Support Project at Korea University, taking a leading role in developing AI-integrated pedagogy across the university. She served as Secretary General of the Korean Society for the Study of Teacher Education (2026) and previously as Secretary General of the Korean Educational Research Association (2022–2024).",
   education: [
     {
       year: "2024.08",
@@ -57,14 +57,9 @@ export const profile = {
       org: "고려대학교 공학교육혁신센터 (본부 대학혁신지원사업 지원 겸직)",
       primary: true,
     },
-    {
-      period: "2026.01 ~ 현재",
-      role: "사무총장",
-      org: "한국교원교육학회",
-      primary: true,
-    },
     { period: "2026.04 ~ 현재", role: "학술위원", org: "안암교육학회" },
     { period: "2025.06 ~ 현재", role: "회장", org: "한국엄마학자협회(KMSS)" },
+    { period: "2026.01 ~ 2026.12", role: "사무총장", org: "한국교원교육학회" },
     { period: "2024.09 ~ 2025.08", role: "강사", org: "고려대학교 교직팀" },
     { period: "2022.01 ~ 2024.12", role: "사무국장", org: "한국교육학회" },
     { period: "2019.05 ~ 2020.02", role: "입학사정관", org: "동국대학교 입학처" },
