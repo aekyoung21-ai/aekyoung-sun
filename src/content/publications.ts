@@ -273,5 +273,5 @@ export const reports: Report[] = [
   },
 ];
 
-// 홈 Highlights에 노출할 대표논문 3편 (단독/제1저자 위주)
-export const highlights = [publications[2], publications[4], publications[5]];
+// 홈 Highlights에 노출할 대표논문 3편 (단독/제1저자 위주) — ⚠️인덱스 기준: 논문을 맨 앞에 추가하면 번호가 밀리니 같이 고칠 것 (12/31: 교원교육·가이드라인 윤리·교육정책 생성형AI)
+export const highlights = [publications[0], publications[2], publications[4]];
