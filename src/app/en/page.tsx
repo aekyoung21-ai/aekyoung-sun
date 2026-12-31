@@ -12,7 +12,7 @@ const selectedPubs = [
   "Sun, A. (in press). Design principles and operation of generative AI practice activities: Focusing on a major course and a teacher education course in a college of education. Gyowon Gyoyuk [Korean Journal of Teacher Education], 43(1). [in Korean]",
   "Sun, A. (2026). Exploring the ethical framework of generative AI guidelines in Korean universities. Hanguk Gyoyukhak Yeongu [The Korea Educational Review], 32(1), 1-33. [in Korean]",
   "Sun, A. (2025). The potential and challenges of using generative AI in education policy research. Gyoyuk Haengjeonghak Yeongu [Korean Journal of Educational Administration], 43(5), 1-33. [in Korean]",
-  "Sun, A., Park, S., Kang, J., Lee, M., Hong, G., & Shin, H. (2023). An analysis of the Green Smart School policy using Cooper's multidimensional framework. Hanguk Gyoyukhak Yeongu [The Korea Educational Review], 29(4), 129-175. [in Korean]",
+  "Sun, A., Cho, S., Lee, Y., & Shin, H. (2025). Analysis of factors influencing digital literacy in K-12 and policy scenario derivation: Combining multilevel models with generative AI. Gyoyuk Haengjeonghak Yeongu [Korean Journal of Educational Administration], 43(1), 419-454. [in Korean]",
 ];
 
 export default function En() {
