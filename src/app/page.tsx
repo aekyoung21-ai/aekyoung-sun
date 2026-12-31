@@ -166,7 +166,7 @@ export default function Home() {
   return (
     <div className="space-y-14 max-lg:space-y-10">
       {/* ── 매거진 마스트헤드 ── */}
-      <section className="flex flex-col-reverse gap-8 pb-2 sm:flex-row sm:items-end sm:justify-between">
+      <section className="flex flex-col-reverse gap-8 pb-2 sm:flex-row sm:items-start sm:justify-between">
         <div className="min-w-0">
         <div className="accent text-[12px] font-bold uppercase tracking-[0.3em]">
           Researcher · AI in Education
@@ -193,7 +193,7 @@ export default function Home() {
           alt="선애경 프로필 사진"
           width={800}
           height={1000}
-          className="w-[180px] shrink-0 rounded-xl object-cover sm:w-[220px] lg:w-[260px]"
+          className="aspect-[4/5] w-[180px] shrink-0 rounded-xl object-cover object-top sm:w-[190px]"
         />
       </section>
 
